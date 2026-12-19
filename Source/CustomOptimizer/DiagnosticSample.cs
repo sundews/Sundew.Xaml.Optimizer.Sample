@@ -21,7 +21,7 @@ public class DiagnosticSample : IXamlOptimizer
     /// <summary>
     /// Gets the list of platforms supported by this component.
     /// </summary>
-    public IReadOnlyList<XamlPlatform> SupportedPlatforms => [XamlPlatform.WPF];
+    public IReadOnlyList<XamlPlatform> SupportedPlatforms => [XamlPlatform.WPF, XamlPlatform.Avalonia];
 
     /// <summary>
     /// Optimizes the specified XAML files asynchronously.
@@ -32,7 +32,21 @@ public class DiagnosticSample : IXamlOptimizer
     /// <returns>The optimization result.</returns>
     public ValueTask<OptimizationResult> OptimizeAsync(XamlFiles xamlFiles, XamlPlatformInfo xamlPlatformInfo, ProjectInfo projectInfo)
     {
-        var xamlDiagnostic = new XamlDiagnostic("DS0001", "This is a sample diagnostic from the DiagnosticSample optimizer.", [], DiagnosticSeverity.Warning, xamlFiles[0].Reference.Path, 1, 1, 1, 1);
+        if (xamlFiles.Count == 0)
+        {
+            return OptimizationResult.None();
+        }
+
+        var xamlDiagnostic = new XamlDiagnostic(
+            "DS0001",
+            $"This is a sample diagnostic from the DiagnosticSample optimizer. Platform: {xamlPlatformInfo.XamlPlatform}, xaml files: {xamlFiles.Count}.",
+            [],
+            DiagnosticSeverity.Warning,
+            xamlFiles[0].Reference.Path,
+            1,
+            1,
+            1,
+            1);
         return OptimizationResult.Report(xamlDiagnostic);
     }
 }

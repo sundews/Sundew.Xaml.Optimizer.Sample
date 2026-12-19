@@ -1,0 +1,24 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:sxd="http://sundew.dev/xaml/design"
+        x:Class="Sundew.Xaml.Optimizer.Sample.Avalonia.MainWindow"
+        mc:Ignorable="d sxd"
+        Width="800" Height="450"
+        Title="Sundew.Xaml.Optimizer Avalonia sample">
+  <Grid RowDefinitions="Auto,*">
+    <TextBlock Grid.Row="0" FontSize="32" Margin="12" Text="Sundew.Xaml.Optimizer Avalonia sample" />
+    <Border Grid.Row="1" Margin="12" CornerRadius="12" BorderThickness="2"
+            BorderBrush="{DynamicResource AccentBrush}"
+            Background="{DynamicResource SurfaceBrush}">
+      <StackPanel Margin="12" Spacing="8">
+        <TextBlock x:Name="KeptTextBlock" TextWrapping="Wrap"
+                   Text="The DiagnosticSample optimizer reports DS0001 for this project at build time." />
+        <TextBlock x:Name="DesignOnlyTextBlock" sxd:DesignOnly="True" TextWrapping="Wrap"
+                   Foreground="{DynamicResource DesignOnlyBrush}"
+                   Text="Design time only: the DesignOnlyOptimizer removes this element before the build sees it." />
+      </StackPanel>
+    </Border>
+  </Grid>
+</Window>

@@ -25,13 +25,13 @@ public partial class App
                     "/Sundew.Xaml.Optimizer.Sample.Wpf;component/Themes/Forrest.xaml",
                     [
                         new Sundew.Xaml.Theming.ThemeMode("/Sundew.Xaml.Optimizer.Sample.Wpf;component/Themes/Forrest/Modes/Dark.xaml"),
-                        new Sundew.Xaml.Theming.ThemeMode("/Sundew.Xaml.Optimizer.Sample.Wpf;component/Themes/Forrest/Modes/Light.xaml")
+                        new Sundew.Xaml.Theming.ThemeMode("/Sundew.Xaml.Optimizer.Sample.Wpf;component/Themes/Forrest/Modes/Light.xaml"),
                     ]),
                 new Theme(
                     "/Sundew.Xaml.Optimizer.Sample.Wpf;component/Themes/Sky.xaml",
                     [
                         new Sundew.Xaml.Theming.ThemeMode("/Sundew.Xaml.Optimizer.Sample.Wpf;component/Themes/Sky/Modes/Dark.xaml"),
-                        new Sundew.Xaml.Theming.ThemeMode("/Sundew.Xaml.Optimizer.Sample.Wpf;component/Themes/Sky/Modes/Light.xaml")
+                        new Sundew.Xaml.Theming.ThemeMode("/Sundew.Xaml.Optimizer.Sample.Wpf;component/Themes/Sky/Modes/Light.xaml"),
                     ]),
             },
             true);

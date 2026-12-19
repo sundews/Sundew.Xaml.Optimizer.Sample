@@ -23,6 +23,10 @@
     <BuildType Solution="Ad-Hoc|*" Project="Release" />
     <BuildType Solution="AppStore|*" Project="Release" />
   </Project>
+  <Project Path="Sundew.Xaml.Optimizer.Sample.Avalonia/Sundew.Xaml.Optimizer.Sample.Avalonia.csproj">
+    <BuildType Solution="Ad-Hoc|*" Project="Release" />
+    <BuildType Solution="AppStore|*" Project="Release" />
+  </Project>
   <Project Path="Sundew.Xaml.Optimizer.Sample.Wpf/Sundew.Xaml.Optimizer.Sample.Wpf.csproj">
     <BuildType Solution="Ad-Hoc|*" Project="Release" />
     <BuildType Solution="AppStore|*" Project="Release" />

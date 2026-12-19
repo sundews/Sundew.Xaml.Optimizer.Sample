@@ -1,0 +1,17 @@
+{
+  "IsEnabled": true,
+  "Optimizers": [
+    {
+      "Name": "DiagnosticSample",
+      "IsEnabled": true,
+      "Settings": {
+      }
+    },
+    {
+      "Name": "DesignOnlyOptimizer",
+      "IsEnabled": true,
+      "Settings": {
+      }
+    }
+  ]
+}
